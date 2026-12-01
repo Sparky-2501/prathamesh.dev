@@ -23,9 +23,9 @@ export const platforms = [
     icon: SiCodechef,
     color: "#d9a066",
     stats: [
-      { label: "Solved", value: 600, suffix: "+" },
-      { label: "Rating", value: 1400, suffix: "+" },
-      { label: "Stars", text: "2★" },
+      { label: "Solved", value: 700, suffix: "+" },
+      { label: "Contests", value: 50, suffix: "+" },
+      { label: "Stars", text: "1★" },
     ],
   },
   {
@@ -36,7 +36,7 @@ export const platforms = [
     color: "#ffa116",
     stats: [
       { label: "Solved", value: 300, suffix: "+" },
-      { label: "Rank", value: 423274, suffix: "+" }
+      { label: "Rank", value: 362825, suffix: "+" }
     ],
   },
 ];

@@ -13,8 +13,8 @@ import { platforms, headline, CODOLIO_URL } from "../data/competitive";
  * Data lives in src/data/competitive.js
  */
 export default function Competitive() {
-  const codechef = platforms.find((p) => p.name === "CodeChef");
-  const rating = codechef?.stats.find((s) => s.label === "Rating");
+  const LeetCode = platforms.find((p) => p.name === "LeetCode");
+  const rank = LeetCode?.stats.find((s) => s.label === "Rank");
 
   return (
     <section id="dsa" className="premium-section bg-[#030b1a] overflow-hidden">
@@ -34,12 +34,12 @@ export default function Competitive() {
               </div>
               <div className="mt-2 text-sm text-white/50">{headline.total.label}</div>
             </div>
-            {rating && (
+            {rank && (
               <div className="border-t border-white/20 py-7">
                 <div className="font-mono text-6xl md:text-7xl font-bold text-[#4fe3ff] tabular-nums">
-                  <CountUp to={rating.value} />
+                  <CountUp to={rank.value} />
                 </div>
-                <div className="mt-2 text-sm text-white/50">CodeChef rating</div>
+                <div className="mt-2 text-sm text-white/50">leetcode rank</div>
               </div>
             )}
             <div className="border-t border-white/20" />
