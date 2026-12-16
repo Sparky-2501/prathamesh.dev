@@ -92,12 +92,6 @@ export const skillCategories = [
       { name: "Render", icon: SiRender, color: "#46e3b7", level: "comfortable" },
       { name: "Docker", icon: SiDocker, color: "#2496ed", level: "learning" },
       { name: "Kubernetes", icon: SiKubernetes, color: "#326ce5", level: "learning" },
-      { name: "Grafana", icon: SiGrafana, color: "#f46800", level: "learning" },
-      { name: "Prometheus", icon: SiPrometheus, color: "#e6522c", level: "learning" },
-      { name: "Apache Kafka", icon: SiApachekafka, color: "#ffffff", level: "learning" },
-      { name: "OpenTelemetry", icon: SiOpentelemetry, color: "#f5a800", level: "learning" },
-      { name: "Jaeger", icon: SiJaeger, color: "#ffc107", level: "learning" },
-      { name: "K6", icon: SiK6, color: "#00b4ff", level: "learning" },
     ],
   },
 ];

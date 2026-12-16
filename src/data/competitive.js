@@ -25,7 +25,7 @@ export const platforms = [
     stats: [
       { label: "Solved", value: 700, suffix: "+" },
       { label: "Contests", value: 50, suffix: "+" },
-      { label: "Stars", text: "1★" },
+      { label: "Stars", text: "2★" },
     ],
   },
   {

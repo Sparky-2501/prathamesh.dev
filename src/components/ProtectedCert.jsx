@@ -8,7 +8,7 @@ import React, { useEffect, useRef } from "react";
  *
  * NOTE: no website can truly block OS-level screenshots or screen recording. This is a deterrent.
  */
-const WATERMARK = "Prathamesh Shelke  •  portfolio preview";
+const WATERMARK = "";
 
 export default function ProtectedCert({ src, alt, blurred = false, className = "", style, onClick }) {
   const ref = useRef(null);

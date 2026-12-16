@@ -11,19 +11,11 @@ import cert1 from "../assets/cert1.jpg";
 
 export const certificates = [
   {
-    title: "Delta - Full Stack Web Development",
+    title: "Sigma - Full Stack Web Development",
     platform: "Apna College",
     date: "January 2026",
     description: "Completed a comprehensive full stack development course covering the MERN stack, building dynamic web applications from scratch.",
     image: cert5,
-    verifyUrl: "",
-  },
-  {
-    title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
-    platform: "Oracle University",
-    date: "September 2025",
-    description: "Foundations of AI, machine learning, deep learning and generative AI on Oracle Cloud Infrastructure.",
-    image: cert4,
     verifyUrl: "",
   },
   {
@@ -32,14 +24,6 @@ export const certificates = [
     date: "August 2025",
     description: "How RAG grounds large language models in external knowledge to give accurate, up-to-date answers.",
     image: cert2,
-    verifyUrl: "",
-  },
-  {
-    title: "Ethical Considerations for Generative AI",
-    platform: "IBM SkillsBuild",
-    date: "August 2025",
-    description: "Responsible and ethical use of generative AI: bias, transparency, privacy and governance.",
-    image: cert3,
     verifyUrl: "",
   },
   {
