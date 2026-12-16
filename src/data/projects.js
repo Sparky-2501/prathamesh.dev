@@ -22,10 +22,21 @@ import vantra from "../assets/vantra.jpg";
 import scar from "../assets/scar.jpg";
 import kulprit from "../assets/kulprit.jpg";
 import kalix from "../assets/kalix.jpg";
+import fluke from "../assets/fluke.jpg";
 
 export const FEATURED_COUNT = 3;
 
 export const projects = [
+  {
+    title: "fluke",
+    subtitle: "AI Interview preparation agent",
+    category: "AI-Full Stack",
+    image: fluke,
+    desc: "A full-stack Ai mock interview platform that parses a resume and runs interviews, CS fundamentals mcq tests, roadmap designing. ",
+    tech: ["Node.js", "Express", "MongoDB", "React.js", "Ollama", "Groq", "Hugging Face"],
+    github: "https://github.com/Sparky-2501/AI-major-project-1-FLUKE",
+    live: "https://fluke-e2s2.onrender.com/",
+  },
   {
     title: "Wanderlust",
     subtitle: "Airbnb like Full Stack Rental Platform",
@@ -60,7 +71,7 @@ export const projects = [
   {
     title: "Scar",
     subtitle: "Amazon like e-commerce platform features atomic inventory management",
-    category: "Devops",
+    category: "Full Stack",
     image: scar,
     desc: "features atomic inventory management to prevent overselling, dynamic promotional campaigns, role-based access control, secure authentication, real-time sales analytics, and a responsive storefront with advanced animations.",
     tech: ["MERN stack", "Docker", "NGINX"],
@@ -69,23 +80,12 @@ export const projects = [
   },
 
   {
-    title: "Kulprit",
-    subtitle: "coming soon...",
-    category: "Devops",
-    image: kulprit,
-    desc: "",
-    tech: [],
-    github: "",
-    live: "",
-  },
-
-  {
-    title: "Kalix",
-    subtitle: "a personalized website for interview preparation using local llm(ollama).",
-    category: "Devops",
+    title: "Scout",
+    subtitle: "a personalized website to find open opportunities on different platforms using local llm(ollama).",
+    category: "LLM",
     image: kalix,
     //desc: "a personalized website for interview preparation using local llm(ollama).",
-    tech: [],
+    tech: ["JavaScript","Ollama"],
     github: "",
     live: "",
   },
