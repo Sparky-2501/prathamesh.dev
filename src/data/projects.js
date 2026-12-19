@@ -38,14 +38,14 @@ export const projects = [
     live: "https://fluke-e2s2.onrender.com/",
   },
   {
-    title: "Wanderlust",
-    subtitle: "Airbnb like Full Stack Rental Platform",
+    title: "Scar",
+    subtitle: "Amazon like e-commerce platform ",
     category: "Full Stack",
-    image: wanderlust,
-    desc: "A full-stack Airbnb-style application. Includes CRUD listings of properties, authentication, reviews, image uploads, validation, and deployment.",
-    tech: ["Node.js", "Express", "MongoDB", "EJS", "Cloudinary", "Passport.js", "Mapbox"],
-    github: "https://github.com/Sparky-2501/major-project-1-wanderlust",
-    live: "https://wanderlust-gns2.onrender.com/listings",
+    image: scar,
+    desc: "(Next.js 16, TypeScript, MongoDB) with product browsing, typo-tolerant search, cart, checkout and order history, so customers can find and buy menswear without creating a password. It is server-rendered with a custom search that handles misspellings, and runs on Vercel with MongoDB Atlas, Cloudinary and a CI-style push-to-deploy flow from GitHub.",
+    tech: ["MERN stack", "Docker", "NGINX"],
+    github: "https://github.com/Sparky-2501/dev-major-project-5-SCAR",
+    live: "https://scar-nine-olive.vercel.app/",
   },
   {
     title: "Yorsa",
@@ -54,9 +54,20 @@ export const projects = [
     image: yorsa,
     desc: "A real-time video conferencing application built using React, Node.js, WebRTC, Socket.io, enabling video calls, screen sharing, and group communication.",
     tech: ["MongoDB","Express.js","React", "Node.js", "WebRTC", "Socket.io", "llm" ],
-    github: "https://github.com/Sparky-2501/02-dev-major-project-2-yorsa", 
+    github: "https://github.com/Sparky-2501/dev-major-project-2-YORSA", 
     live: "https://yorsa.onrender.com/"
   },
+  {
+    title: "Wanderlust",
+    subtitle: "Airbnb like Full Stack Rental Platform",
+    category: "Full Stack",
+    image: wanderlust,
+    desc: "A full-stack Airbnb-style application. Includes CRUD listings of properties, authentication, reviews, image uploads, validation, and deployment.",
+    tech: ["Node.js", "Express", "MongoDB", "EJS", "Cloudinary", "Passport.js", "Mapbox"],
+    github: "https://github.com/Sparky-2501/major-project-1-WANDERLUST",
+    live: "https://wanderlust-gns2.onrender.com/",
+  },
+  
   {
     title: "Vantra",
     subtitle: "Uber like Full Stack Ride Hailing Platform",
@@ -64,20 +75,11 @@ export const projects = [
     image: vantra,
     desc: "A full-stack ride hailing application. It includes a distributed architecture with microservices, real-time communication, and a user-friendly interface for booking rides.",
     tech: ["MongoDB","Express.js","React", "Node.js","Microservices"],
-    github: "https://github.com/Sparky-2501/02-dev-major-project-3-winston",
+    github: "https://github.com/Sparky-2501/dev-major-project-3-VANTRA",
     live: "",
   },
 
-  {
-    title: "Scar",
-    subtitle: "Amazon like e-commerce platform features atomic inventory management",
-    category: "Full Stack",
-    image: scar,
-    desc: "features atomic inventory management to prevent overselling, dynamic promotional campaigns, role-based access control, secure authentication, real-time sales analytics, and a responsive storefront with advanced animations.",
-    tech: ["MERN stack", "Docker", "NGINX"],
-    github: "https://github.com/Sparky-2501/02-dev-major-project-5-scar",
-    live: "https://scar-8k4z.onrender.com/",
-  },
+  
 
   {
     title: "Scout",
